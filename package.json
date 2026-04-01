@@ -1,0 +1,22 @@
+{
+    "name": "airportcode",
+    "version": "0.0.1",
+    "author": "Biraj Bogati <biraj.bogati11@gmail.com>",
+    "description": "Find airport codes and corresponding country details",
+    "main": "airportcode.js",
+    "engines": {
+        "node": ">=12.0.0"
+    },
+    "keywords": [
+        "airport",
+        "iata",
+        "icao",
+        "country",
+        "code"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Birajbgt/countrycode.git"
+    },
+    "license": "MIT"
+}
